@@ -29,11 +29,11 @@ LANG_COLORS = {
 }
 
 
-def clean_snake_svg(path: str, snake_color: str) -> None:
-    if not os.path.exists(path):
-        print(f"Skipping missing snake SVG: {path}")
+def clean_snake_svg(in_path: str, out_path: str, snake_color: str) -> None:
+    if not os.path.exists(in_path):
+        print(f"Skipping missing snake SVG: {in_path}")
         return
-    with open(path, "r", encoding="utf-8") as f:
+    with open(in_path, "r", encoding="utf-8") as f:
         svg = f.read()
 
     # 1. Remove bottom progress bar rects and their styles/keyframes
@@ -52,9 +52,9 @@ def clean_snake_svg(path: str, snake_color: str) -> None:
         count=1,
     )
 
-    with open(path, "w", encoding="utf-8") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         f.write(svg)
-    print(f"Cleaned snake SVG: {path}")
+    print(f"Cleaned snake SVG: {in_path} -> {out_path}")
 
 
 def graphql_request(query: str, variables: dict, token: str) -> dict:
@@ -308,11 +308,20 @@ def render_stats_svg(stats: dict, theme: str) -> str:
 
 
 def main() -> None:
-    dist_dir = os.environ.get("DIST_DIR", "dist")
-    os.makedirs(dist_dir, exist_ok=True)
+    in_dir = os.environ.get("IN_DIR", "dist")
+    out_dir = os.environ.get("OUT_DIR", "out")
+    os.makedirs(out_dir, exist_ok=True)
 
-    clean_snake_svg(os.path.join(dist_dir, "github-snake-dark.svg"), "#a371f7")
-    clean_snake_svg(os.path.join(dist_dir, "github-snake.svg"), "#8250df")
+    clean_snake_svg(
+        os.path.join(in_dir, "github-snake-dark.svg"),
+        os.path.join(out_dir, "github-snake-dark.svg"),
+        "#a371f7",
+    )
+    clean_snake_svg(
+        os.path.join(in_dir, "github-snake.svg"),
+        os.path.join(out_dir, "github-snake.svg"),
+        "#8250df",
+    )
 
     token = os.environ.get("GITHUB_TOKEN", "")
     username = os.environ.get("GITHUB_USER", "Levertize")
@@ -324,7 +333,7 @@ def main() -> None:
     print("Fetched stats:", json.dumps(stats))
 
     for theme in ("dark", "light"):
-        out_path = os.path.join(dist_dir, f"stats-{theme}.svg")
+        out_path = os.path.join(out_dir, f"stats-{theme}.svg")
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(render_stats_svg(stats, theme))
         print(f"Wrote {out_path}")
