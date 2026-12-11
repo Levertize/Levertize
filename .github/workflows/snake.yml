@@ -24,8 +24,15 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-light&color_snake=#8250df
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#a371f7
+
+      - name: Clean snake progress bar and generate Bento stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          DIST_DIR: dist
+        run: python3 .github/scripts/build_readme_assets.py
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

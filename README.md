@@ -1,8 +1,10 @@
 ## Iqbal Dwi Ganjar Saefullah
 
+<sub>`Informatics Student · Web, Database Systems & Mobile Development`</sub>
+
 <img align="right" src="assets/profile-art.png" width="200" alt="Profile illustration" />
 
-Informatics student based in Indonesia, focused on **Web/Database Systems** and **Mobile Development**. Outside of coding, I enjoy tweaking PC hardware and spending time fishing.
+Based in Indonesia, building practical web applications, database systems, and Android apps. Outside of coding, I spend my time tweaking PC hardware and fishing.
 
 ### Tech Stack
 
@@ -31,6 +33,14 @@ Informatics student based in Indonesia, focused on **Web/Database Systems** and 
 </p>
 
 <br clear="right" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Levertize/Levertize/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Levertize/Levertize/output/stats-light.svg" />
+    <img alt="GitHub overview and top languages" src="https://raw.githubusercontent.com/Levertize/Levertize/output/stats-dark.svg" />
+  </picture>
+</p>
 
 ---
 
