@@ -36,10 +36,8 @@ def clean_snake_svg(in_path: str, out_path: str, snake_color: str) -> None:
     with open(in_path, "r", encoding="utf-8") as f:
         svg = f.read()
 
-    # 1. Remove bottom progress bar rects and their styles/keyframes
+    # 1. Remove only the bottom progress bar <rect class="u ..."/> elements (keep <style> CSS intact!)
     svg = re.sub(r'<rect class="u[^"]*"[^>]*/>', "", svg)
-    svg = re.sub(r"@keyframes u\d*\{[^}]*\}", "", svg)
-    svg = re.sub(r"\.u(?:\.u\d+)?\{[^}]*\}", "", svg)
 
     # 2. Enforce clean purple snake color
     svg = re.sub(r"--cs:[^;}\s]+", f"--cs:{snake_color}", svg)
