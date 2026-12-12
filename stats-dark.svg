@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="122" viewBox="0 0 830 122" fill="none">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="441" y="46" width="371" height="8" rx="4" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="406" height="121" rx="8" fill="#161b22" stroke="#30363d" />
+  <text x="18" y="27" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">GitHub Overview</text>
+  <text x="388" y="27" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11">last 12 months</text>
+
+  <text x="18" y="74" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600">1,018</text>
+  <text x="18" y="96" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Contributions</text>
+
+  <text x="164" y="74" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600">36</text>
+  <text x="164" y="96" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Repositories</text>
+
+  <text x="296" y="74" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600">5</text>
+  <text x="296" y="96" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Stars Earned</text>
+
+  <rect x="423.5" y="0.5" width="406" height="121" rx="8" fill="#161b22" stroke="#30363d" />
+  <text x="441" y="27" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Most Used Languages</text>
+  <text x="811" y="27" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11">public repos</text>
+
+  <rect x="441" y="46" width="371" height="8" rx="4" fill="#21262d" />
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="441.0" y="46.0" width="135.9" height="8.0" fill="#f1e05a" /><rect x="578.9" y="46.0" width="117.7" height="8.0" fill="#3178c6" /><rect x="698.6" y="46.0" width="66.2" height="8.0" fill="#4F5D95" /><rect x="766.7" y="46.0" width="22.9" height="8.0" fill="#e34c26" /><rect x="791.6" y="46.0" width="20.4" height="8.0" fill="#663399" />
+  </g>
+
+  <circle cx="445" cy="74" r="4" fill="#f1e05a" /><text x="455" y="78" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">JavaScript <tspan fill="#8b949e" font-weight="400">32.1%</tspan></text><circle cx="571" cy="74" r="4" fill="#3178c6" /><text x="581" y="78" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">TypeScript <tspan fill="#8b949e" font-weight="400">27.8%</tspan></text><circle cx="697" cy="74" r="4" fill="#4F5D95" /><text x="707" y="78" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">PHP <tspan fill="#8b949e" font-weight="400">15.6%</tspan></text><circle cx="445" cy="98" r="4" fill="#e34c26" /><text x="455" y="102" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">HTML <tspan fill="#8b949e" font-weight="400">5.4%</tspan></text><circle cx="571" cy="98" r="4" fill="#663399" /><text x="581" y="102" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">CSS <tspan fill="#8b949e" font-weight="400">4.8%</tspan></text>
+</svg>
