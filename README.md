@@ -4,7 +4,7 @@
 
 <img align="right" src="assets/profile-art.png" width="200" alt="Profile illustration" />
 
-Based in Indonesia, building practical web applications, database systems, and Android apps. Outside of coding, I spend my time tweaking PC hardware and fishing.
+Based in Indonesia, building practical web applications, database systems, and Android apps. Outside of coding, I spend my time tweaking PC hardware.
 
 ### Tech Stack
 
